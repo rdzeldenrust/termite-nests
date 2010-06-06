@@ -1,0 +1,1839 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Creator: dvips(k) 5.96 Copyright 2005 Radical Eye Software
+%%Title: master.dvi
+%%CreationDate: Tue Jul  6 18:14:37 2010
+%%BoundingBox: 129 – 549 – 400 669
+%%DocumentFonts: Times-Roman Times-Roman-MISO CMR10 CMMI10
+%%EndComments
+%DVIPSWebPage: (www.radicaleye.com)
+%DVIPSCommandLine: /usr/texbin/dvips -Ppdf -q -E -o master.eps
+%+ master.dvi
+%DVIPSParameters: dpi=8000
+%DVIPSSource:  TeX output 2010.07.06:1814
+%%BeginProcSet: tex.pro 0 0
+%!
+/TeXDict 300 dict def TeXDict begin/N{def}def/B{bind def}N/S{exch}N/X{S
+N}B/A{dup}B/TR{translate}N/isls false N/vsize 11 72 mul N/hsize 8.5 72
+mul N/landplus90{false}def/@rigin{isls{[0 landplus90{1 -1}{-1 1}ifelse 0
+0 0]concat}if 72 Resolution div 72 VResolution div neg scale isls{
+landplus90{VResolution 72 div vsize mul 0 exch}{Resolution -72 div hsize
+mul 0}ifelse TR}if Resolution VResolution vsize -72 div 1 add mul TR[
+matrix currentmatrix{A A round sub abs 0.00001 lt{round}if}forall round
+exch round exch]setmatrix}N/@landscape{/isls true N}B/@manualfeed{
+statusdict/manualfeed true put}B/@copies{/#copies X}B/FMat[1 0 0 -1 0 0]
+N/FBB[0 0 0 0]N/nn 0 N/IEn 0 N/ctr 0 N/df-tail{/nn 8 dict N nn begin
+/FontType 3 N/FontMatrix fntrx N/FontBBox FBB N string/base X array
+/BitMaps X/BuildChar{CharBuilder}N/Encoding IEn N end A{/foo setfont}2
+array copy cvx N load 0 nn put/ctr 0 N[}B/sf 0 N/df{/sf 1 N/fntrx FMat N
+df-tail}B/dfs{div/sf X/fntrx[sf 0 0 sf neg 0 0]N df-tail}B/E{pop nn A
+definefont setfont}B/Cw{Cd A length 5 sub get}B/Ch{Cd A length 4 sub get
+}B/Cx{128 Cd A length 3 sub get sub}B/Cy{Cd A length 2 sub get 127 sub}
+B/Cdx{Cd A length 1 sub get}B/Ci{Cd A type/stringtype ne{ctr get/ctr ctr
+1 add N}if}B/CharBuilder{save 3 1 roll S A/base get 2 index get S
+/BitMaps get S get/Cd X pop/ctr 0 N Cdx 0 Cx Cy Ch sub Cx Cw add Cy
+setcachedevice Cw Ch true[1 0 0 -1 -.1 Cx sub Cy .1 sub]{Ci}imagemask
+restore}B/D{/cc X A type/stringtype ne{]}if nn/base get cc ctr put nn
+/BitMaps get S ctr S sf 1 ne{A A length 1 sub A 2 index S get sf div put
+}if put/ctr ctr 1 add N}B/I{cc 1 add D}B/bop{userdict/bop-hook known{
+bop-hook}if/SI save N @rigin 0 0 moveto/V matrix currentmatrix A 1 get A
+mul exch 0 get A mul add .99 lt{/QV}{/RV}ifelse load def pop pop}N/eop{
+SI restore userdict/eop-hook known{eop-hook}if showpage}N/@start{
+userdict/start-hook known{start-hook}if pop/VResolution X/Resolution X
+1000 div/DVImag X/IEn 256 array N 2 string 0 1 255{IEn S A 360 add 36 4
+index cvrs cvn put}for pop 65781.76 div/vsize X 65781.76 div/hsize X}N
+/p{show}N/RMat[1 0 0 -1 0 0]N/BDot 260 string N/Rx 0 N/Ry 0 N/V{}B/RV/v{
+/Ry X/Rx X V}B statusdict begin/product where{pop false[(Display)(NeXT)
+(LaserWriter 16/600)]{A length product length le{A length product exch 0
+exch getinterval eq{pop true exit}if}{pop}ifelse}forall}{false}ifelse
+end{{gsave TR -.1 .1 TR 1 1 scale Rx Ry false RMat{BDot}imagemask
+grestore}}{{gsave TR -.1 .1 TR Rx Ry scale 1 1 false RMat{BDot}
+imagemask grestore}}ifelse B/QV{gsave newpath transform round exch round
+exch itransform moveto Rx 0 rlineto 0 Ry neg rlineto Rx neg 0 rlineto
+fill grestore}B/a{moveto}B/delta 0 N/tail{A/delta X 0 rmoveto}B/M{S p
+delta add tail}B/b{S p tail}B/c{-4 M}B/d{-3 M}B/e{-2 M}B/f{-1 M}B/g{0 M}
+B/h{1 M}B/i{2 M}B/j{3 M}B/k{4 M}B/w{0 rmoveto}B/l{p -4 w}B/m{p -3 w}B/n{
+p -2 w}B/o{p -1 w}B/q{p 1 w}B/r{p 2 w}B/s{p 3 w}B/t{p 4 w}B/x{0 S
+rmoveto}B/y{3 2 roll p a}B/bos{/SS save N}B/eos{SS restore}B end
+
+%%EndProcSet
+%%BeginProcSet: alt-rule.pro 0 0
+%!
+% Patch by TVZ
+% Makes dvips files draw rules with stroke rather than fill.
+% Makes narrow rules more predictable at low resolutions
+% after distilling to PDF.
+% May have unknown consequences for very thick rules.
+% Tested only with dvips 5.85(k).
+TeXDict begin
+/QV {
+  gsave newpath /ruleY X /ruleX X
+  Rx Ry gt
+  { ruleX ruleY Ry 2 div sub moveto Rx 0 rlineto Ry }
+  { ruleX Rx 2 div add ruleY moveto 0 Ry neg rlineto Rx }
+  ifelse
+  setlinewidth 0 setlinecap stroke grestore
+} bind def
+end
+
+%%EndProcSet
+%%BeginProcSet: psfrag.pro 0 0
+%%
+%% This is file `psfrag.pro',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% psfrag.dtx  (with options: `filepro')
+%% 
+%% Copyright (c) 1996 Craig Barratt, Michael C. Grant, and David Carlisle.
+%% All rights reserved.
+%% 
+%% This file is part of the PSfrag package.
+%% 
+userdict begin
+/PSfragLib 90 dict def
+/PSfragDict 6 dict def
+/PSfrag { PSfragLib begin load exec end } bind def
+end
+PSfragLib begin
+/RO /readonly      load def
+/CP /currentpoint  load def
+/CM /currentmatrix load def
+/B { bind RO def } bind def
+/X { exch def } B
+/MD { { X } forall } B
+/OE { end exec PSfragLib begin } B
+/S false def
+/tstr 8 string def
+/islev2 { languagelevel } stopped { false } { 2 ge } ifelse def
+[ /sM /tM /srcM /dstM /dM /idM /srcFM /dstFM ] { matrix def } forall
+sM currentmatrix RO pop
+dM defaultmatrix RO idM invertmatrix RO pop
+srcFM identmatrix pop
+/Hide { gsave { CP } stopped not newpath clip { moveto } if } B
+/Unhide { { CP } stopped not grestore { moveto } if } B
+/setrepl islev2 {{ /glob currentglobal def true setglobal array astore
+                   globaldict exch /PSfrags exch put glob setglobal }}
+                {{ array astore /PSfrags X }} ifelse B
+/getrepl islev2 {{ globaldict /PSfrags get aload length }}
+                {{ PSfrags aload length }} ifelse B
+/convert {
+   /src X src length string
+   /c 0 def src length {
+      dup c src c get dup 32 lt { pop 32 } if put /c c 1 add def
+   } repeat
+} B
+/Begin {
+    /saver save def
+    srcFM exch 3 exch put
+    0 ne /debugMode X 0 setrepl
+    dup /S exch dict def { S 3 1 roll exch convert exch put } repeat
+    srcM CM dup invertmatrix pop
+    mark { currentdict { end } stopped { pop exit } if } loop
+    PSfragDict counttomark { begin } repeat pop
+} B
+/End {
+    mark { currentdict end dup PSfragDict eq { pop exit } if } loop
+    counttomark { begin } repeat pop
+    getrepl saver restore
+    7 idiv dup /S exch dict def {
+        6 array astore /mtrx X tstr cvs /K X
+        S K [ S K known { S K get aload pop } if mtrx ] put
+    } repeat
+} B
+/Place {
+    tstr cvs /K X
+    S K known {
+        bind /proc X tM CM pop
+        CP /cY X /cX X
+        0 0 transform idtransform neg /aY X neg /aX X
+        S K get dup length /maxiter X
+        /iter 1 def {
+            iter maxiter ne { /saver save def } if
+            tM setmatrix aX aY translate
+            [ exch aload pop idtransform ] concat
+            cX neg cY neg translate cX cY moveto
+            /proc load OE
+            iter maxiter ne { saver restore /iter iter 1 add def } if
+        } forall
+        /noXY { CP /cY X /cX X } stopped def
+        tM setmatrix noXY { newpath } { cX cY moveto } ifelse
+    } {
+        Hide OE Unhide
+    } ifelse
+} B
+/normalize {
+    2 index dup mul 2 index dup mul add sqrt div
+    dup 4 -1 roll exch mul 3 1 roll mul
+} B
+/replace {
+    aload pop MD
+    CP /bY X /lX X gsave sM setmatrix
+    str stringwidth abs exch abs add dup 0 eq
+        { pop } { 360 exch div dup scale } ifelse
+    lX neg bY neg translate newpath lX bY moveto
+    str { /ch X ( ) dup 0 ch put false charpath ch Kproc } forall
+    flattenpath pathbbox [ /uY /uX /lY /lX ] MD
+    CP grestore moveto
+    currentfont /FontMatrix get dstFM copy dup
+    0 get 0 lt { uX lX /uX X /lX X } if
+    3 get 0 lt { uY lY /uY X /lY X } if
+    /cX uX lX add 0.5 mul def
+    /cY uY lY add 0.5 mul def
+    debugMode { gsave 0 setgray 1 setlinewidth
+        lX lY moveto lX uY lineto uX uY lineto uX lY lineto closepath
+        lX bY moveto uX bY lineto lX cY moveto uX cY lineto
+        cX lY moveto cX uY lineto stroke
+    grestore } if
+    dstFM dup invertmatrix dstM CM srcM
+    2 { dstM concatmatrix } repeat pop
+    getrepl /temp X
+        S str convert get {
+            aload pop [ /rot /scl /loc /K ] MD
+            /aX cX def /aY cY def
+            loc {
+                dup 66  eq { /aY bY def } { % B
+                dup 98  eq { /aY lY def } { % b
+                dup 108 eq { /aX lX def } { % l
+                dup 114 eq { /aX uX def } { % r
+                dup 116 eq { /aY uY def }   % t
+                if } ifelse } ifelse } ifelse } ifelse pop
+            } forall
+            K srcFM rot tM rotate dstM
+            2 { tM concatmatrix } repeat aload pop pop pop
+            2 { scl normalize 4 2 roll } repeat
+            aX aY transform
+            /temp temp 7 add def
+        } forall
+    temp setrepl
+} B
+/Rif {
+    S 3 index convert known { pop replace } { exch pop OE } ifelse
+} B
+/XA { bind [ /Kproc /str } B /XC { ] 2 array astore def } B
+/xs   { pop } XA XC
+/xks  { /kern load OE } XA /kern XC
+/xas  { pop ax ay rmoveto } XA /ay /ax XC
+/xws  { c eq { cx cy rmoveto } if } XA /c /cy /cx XC
+/xaws { ax ay rmoveto c eq { cx cy rmoveto } if }
+    XA /ay /ax /c /cy /cx XC
+/raws { xaws { awidthshow } Rif } B
+/rws  { xws { widthshow } Rif } B
+/rks  { xks { kshow } Rif } B
+/ras  { xas { ashow } Rif } B
+/rs   { xs { show } Rif } B
+/rrs { getrepl dup 2 add -1 roll //restore exec setrepl } B
+PSfragDict begin
+islev2 not { /restore { /rrs PSfrag } B } if
+/show       { /rs   PSfrag } B
+/kshow      { /rks  PSfrag } B
+/ashow      { /ras  PSfrag } B
+/widthshow  { /rws  PSfrag } B
+/awidthshow { /raws PSfrag } B
+end PSfragDict RO pop
+end
+
+%%EndProcSet
+%%BeginProcSet: 8r.enc 0 0
+% File 8r.enc  TeX Base 1 Encoding  Revision 2.0  2002-10-30
+%
+% @@psencodingfile@{
+%   author    = "S. Rahtz, P. MacKay, Alan Jeffrey, B. Horn, K. Berry,
+%                W. Schmidt, P. Lehman",
+%   version   = "2.0",
+%   date      = "27nov06",
+%   filename  = "8r.enc",
+%   email     = "tex-fonts@@tug.org",
+%   docstring = "This is the encoding vector for Type1 and TrueType
+%                fonts to be used with TeX.  This file is part of the
+%                PSNFSS bundle, version 9"
+% @}
+% 
+% The idea is to have all the characters normally included in Type 1 fonts
+% available for typesetting. This is effectively the characters in Adobe
+% Standard encoding, ISO Latin 1, Windows ANSI including the euro symbol,
+% MacRoman, and some extra characters from Lucida.
+% 
+% Character code assignments were made as follows:
+% 
+% (1) the Windows ANSI characters are almost all in their Windows ANSI
+% positions, because some Windows users cannot easily reencode the
+% fonts, and it makes no difference on other systems. The only Windows
+% ANSI characters not available are those that make no sense for
+% typesetting -- rubout (127 decimal), nobreakspace (160), softhyphen
+% (173). quotesingle and grave are moved just because it's such an
+% irritation not having them in TeX positions.
+% 
+% (2) Remaining characters are assigned arbitrarily to the lower part
+% of the range, avoiding 0, 10 and 13 in case we meet dumb software.
+% 
+% (3) Y&Y Lucida Bright includes some extra text characters; in the
+% hopes that other PostScript fonts, perhaps created for public
+% consumption, will include them, they are included starting at 0x12.
+% These are /dotlessj /ff /ffi /ffl.
+% 
+% (4) hyphen appears twice for compatibility with both ASCII and Windows.
+%
+% (5) /Euro was assigned to 128, as in Windows ANSI
+%
+% (6) Missing characters from MacRoman encoding incorporated as follows:
+%
+%     PostScript      MacRoman        TeXBase1
+%     --------------  --------------  --------------
+%     /notequal       173             0x16
+%     /infinity       176             0x17
+%     /lessequal      178             0x18
+%     /greaterequal   179             0x19
+%     /partialdiff    182             0x1A
+%     /summation      183             0x1B
+%     /product        184             0x1C
+%     /pi             185             0x1D
+%     /integral       186             0x81
+%     /Omega          189             0x8D
+%     /radical        195             0x8E
+%     /approxequal    197             0x8F
+%     /Delta          198             0x9D
+%     /lozenge        215             0x9E
+%
+/TeXBase1Encoding [
+% 0x00
+ /.notdef /dotaccent /fi /fl
+ /fraction /hungarumlaut /Lslash /lslash
+ /ogonek /ring /.notdef /breve
+ /minus /.notdef /Zcaron /zcaron
+% 0x10
+ /caron /dotlessi /dotlessj /ff
+ /ffi /ffl /notequal /infinity
+ /lessequal /greaterequal /partialdiff /summation
+ /product /pi /grave /quotesingle
+% 0x20
+ /space /exclam /quotedbl /numbersign
+ /dollar /percent /ampersand /quoteright
+ /parenleft /parenright /asterisk /plus
+ /comma /hyphen /period /slash
+% 0x30
+ /zero /one /two /three
+ /four /five /six /seven
+ /eight /nine /colon /semicolon
+ /less /equal /greater /question
+% 0x40
+ /at /A /B /C
+ /D /E /F /G
+ /H /I /J /K
+ /L /M /N /O
+% 0x50
+ /P /Q /R /S
+ /T /U /V /W
+ /X /Y /Z /bracketleft
+ /backslash /bracketright /asciicircum /underscore
+% 0x60
+ /quoteleft /a /b /c
+ /d /e /f /g
+ /h /i /j /k
+ /l /m /n /o
+% 0x70
+ /p /q /r /s
+ /t /u /v /w
+ /x /y /z /braceleft
+ /bar /braceright /asciitilde /.notdef
+% 0x80
+ /Euro /integral /quotesinglbase /florin
+ /quotedblbase /ellipsis /dagger /daggerdbl
+ /circumflex /perthousand /Scaron /guilsinglleft
+ /OE /Omega /radical /approxequal
+% 0x90
+ /.notdef /.notdef /.notdef /quotedblleft
+ /quotedblright /bullet /endash /emdash
+ /tilde /trademark /scaron /guilsinglright
+ /oe /Delta /lozenge /Ydieresis
+% 0xA0
+ /.notdef /exclamdown /cent /sterling
+ /currency /yen /brokenbar /section
+ /dieresis /copyright /ordfeminine /guillemotleft
+ /logicalnot /hyphen /registered /macron
+% 0xB0
+ /degree /plusminus /twosuperior /threesuperior
+ /acute /mu /paragraph /periodcentered
+ /cedilla /onesuperior /ordmasculine /guillemotright
+ /onequarter /onehalf /threequarters /questiondown
+% 0xC0
+ /Agrave /Aacute /Acircumflex /Atilde
+ /Adieresis /Aring /AE /Ccedilla
+ /Egrave /Eacute /Ecircumflex /Edieresis
+ /Igrave /Iacute /Icircumflex /Idieresis
+% 0xD0
+ /Eth /Ntilde /Ograve /Oacute
+ /Ocircumflex /Otilde /Odieresis /multiply
+ /Oslash /Ugrave /Uacute /Ucircumflex
+ /Udieresis /Yacute /Thorn /germandbls
+% 0xE0
+ /agrave /aacute /acircumflex /atilde
+ /adieresis /aring /ae /ccedilla
+ /egrave /eacute /ecircumflex /edieresis
+ /igrave /iacute /icircumflex /idieresis
+% 0xF0
+ /eth /ntilde /ograve /oacute
+ /ocircumflex /otilde /odieresis /divide
+ /oslash /ugrave /uacute /ucircumflex
+ /udieresis /yacute /thorn /ydieresis
+] def
+
+
+%%EndProcSet
+%%BeginProcSet: texps.pro 0 0
+%!
+TeXDict begin/rf{findfont dup length 1 add dict begin{1 index/FID ne 2
+index/UniqueID ne and{def}{pop pop}ifelse}forall[1 index 0 6 -1 roll
+exec 0 exch 5 -1 roll VResolution Resolution div mul neg 0 0]FontType 0
+ne{/Metrics exch def dict begin Encoding{exch dup type/integertype ne{
+pop pop 1 sub dup 0 le{pop}{[}ifelse}{FontMatrix 0 get div Metrics 0 get
+div def}ifelse}forall Metrics/Metrics currentdict end def}{{1 index type
+/nametype eq{exit}if exch pop}loop}ifelse[2 index currentdict end
+definefont 3 -1 roll makefont/setfont cvx]cvx def}def/ObliqueSlant{dup
+sin S cos div neg}B/SlantFont{4 index mul add}def/ExtendFont{3 -1 roll
+mul exch}def/ReEncodeFont{CharStrings rcheck{/Encoding false def dup[
+exch{dup CharStrings exch known not{pop/.notdef/Encoding true def}if}
+forall Encoding{]exch pop}{cleartomark}ifelse}if/Encoding exch def}def
+end
+
+%%EndProcSet
+%%BeginProcSet: special.pro 0 0
+%!
+TeXDict begin/SDict 200 dict N SDict begin/@SpecialDefaults{/hs 612 N
+/vs 792 N/ho 0 N/vo 0 N/hsc 1 N/vsc 1 N/ang 0 N/CLIP 0 N/rwiSeen false N
+/rhiSeen false N/letter{}N/note{}N/a4{}N/legal{}N}B/@scaleunit 100 N
+/@hscale{@scaleunit div/hsc X}B/@vscale{@scaleunit div/vsc X}B/@hsize{
+/hs X/CLIP 1 N}B/@vsize{/vs X/CLIP 1 N}B/@clip{/CLIP 2 N}B/@hoffset{/ho
+X}B/@voffset{/vo X}B/@angle{/ang X}B/@rwi{10 div/rwi X/rwiSeen true N}B
+/@rhi{10 div/rhi X/rhiSeen true N}B/@llx{/llx X}B/@lly{/lly X}B/@urx{
+/urx X}B/@ury{/ury X}B/magscale true def end/@MacSetUp{userdict/md known
+{userdict/md get type/dicttype eq{userdict begin md length 10 add md
+maxlength ge{/md md dup length 20 add dict copy def}if end md begin
+/letter{}N/note{}N/legal{}N/od{txpose 1 0 mtx defaultmatrix dtransform S
+atan/pa X newpath clippath mark{transform{itransform moveto}}{transform{
+itransform lineto}}{6 -2 roll transform 6 -2 roll transform 6 -2 roll
+transform{itransform 6 2 roll itransform 6 2 roll itransform 6 2 roll
+curveto}}{{closepath}}pathforall newpath counttomark array astore/gc xdf
+pop ct 39 0 put 10 fz 0 fs 2 F/|______Courier fnt invertflag{PaintBlack}
+if}N/txpose{pxs pys scale ppr aload pop por{noflips{pop S neg S TR pop 1
+-1 scale}if xflip yflip and{pop S neg S TR 180 rotate 1 -1 scale ppr 3
+get ppr 1 get neg sub neg ppr 2 get ppr 0 get neg sub neg TR}if xflip
+yflip not and{pop S neg S TR pop 180 rotate ppr 3 get ppr 1 get neg sub
+neg 0 TR}if yflip xflip not and{ppr 1 get neg ppr 0 get neg TR}if}{
+noflips{TR pop pop 270 rotate 1 -1 scale}if xflip yflip and{TR pop pop
+90 rotate 1 -1 scale ppr 3 get ppr 1 get neg sub neg ppr 2 get ppr 0 get
+neg sub neg TR}if xflip yflip not and{TR pop pop 90 rotate ppr 3 get ppr
+1 get neg sub neg 0 TR}if yflip xflip not and{TR pop pop 270 rotate ppr
+2 get ppr 0 get neg sub neg 0 S TR}if}ifelse scaleby96{ppr aload pop 4
+-1 roll add 2 div 3 1 roll add 2 div 2 copy TR .96 dup scale neg S neg S
+TR}if}N/cp{pop pop showpage pm restore}N end}if}if}N/normalscale{
+Resolution 72 div VResolution 72 div neg scale magscale{DVImag dup scale
+}if 0 setgray}N/psfts{S 65781.76 div N}N/startTexFig{/psf$SavedState
+save N userdict maxlength dict begin/magscale true def normalscale
+currentpoint TR/psf$ury psfts/psf$urx psfts/psf$lly psfts/psf$llx psfts
+/psf$y psfts/psf$x psfts currentpoint/psf$cy X/psf$cx X/psf$sx psf$x
+psf$urx psf$llx sub div N/psf$sy psf$y psf$ury psf$lly sub div N psf$sx
+psf$sy scale psf$cx psf$sx div psf$llx sub psf$cy psf$sy div psf$ury sub
+TR/showpage{}N/erasepage{}N/setpagedevice{pop}N/copypage{}N/p 3 def
+@MacSetUp}N/doclip{psf$llx psf$lly psf$urx psf$ury currentpoint 6 2 roll
+newpath 4 copy 4 2 roll moveto 6 -1 roll S lineto S lineto S lineto
+closepath clip newpath moveto}N/endTexFig{end psf$SavedState restore}N
+/@beginspecial{SDict begin/SpecialSave save N gsave normalscale
+currentpoint TR @SpecialDefaults count/ocount X/dcount countdictstack N}
+N/@setspecial{CLIP 1 eq{newpath 0 0 moveto hs 0 rlineto 0 vs rlineto hs
+neg 0 rlineto closepath clip}if ho vo TR hsc vsc scale ang rotate
+rwiSeen{rwi urx llx sub div rhiSeen{rhi ury lly sub div}{dup}ifelse
+scale llx neg lly neg TR}{rhiSeen{rhi ury lly sub div dup scale llx neg
+lly neg TR}if}ifelse CLIP 2 eq{newpath llx lly moveto urx lly lineto urx
+ury lineto llx ury lineto closepath clip}if/showpage{}N/erasepage{}N
+/setpagedevice{pop}N/copypage{}N newpath}N/@endspecial{count ocount sub{
+pop}repeat countdictstack dcount sub{end}repeat grestore SpecialSave
+restore end}N/@defspecial{SDict begin}N/@fedspecial{end}B/li{lineto}B
+/rl{rlineto}B/rc{rcurveto}B/np{/SaveX currentpoint/SaveY X N 1
+setlinecap newpath}N/st{stroke SaveX SaveY moveto}N/fil{fill SaveX SaveY
+moveto}N/ellipse{/endangle X/startangle X/yrad X/xrad X/savematrix
+matrix currentmatrix N TR xrad yrad scale 0 0 1 startangle endangle arc
+savematrix setmatrix}N end
+
+%%EndProcSet
+%%BeginFont: CMMI10
+%!PS-AdobeFont-1.1: CMMI10 1.100
+%%CreationDate: 1996 Jul 23 07:53:57
+% Copyright (C) 1997 American Mathematical Society. All Rights Reserved.
+11 dict begin
+/FontInfo 7 dict dup begin
+/version (1.100) readonly def
+/Notice (Copyright (C) 1997 American Mathematical Society. All Rights Reserved) readonly def
+/FullName (CMMI10) readonly def
+/FamilyName (Computer Modern) readonly def
+/Weight (Medium) readonly def
+/ItalicAngle -14.04 def
+/isFixedPitch false def
+end readonly def
+/FontName /CMMI10 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 58 /period put
+readonly def
+/FontBBox{-32 -250 1048 750}readonly def
+currentdict end
+currentfile eexec
+D9D66F633B846A97B686A97E45A3D0AA0529731C99A784CCBE85B4993B2EEBDE
+3B12D472B7CF54651EF21185116A69AB1096ED4BAD2F646635E019B6417CC77B
+532F85D811C70D1429A19A5307EF63EB5C5E02C89FC6C20F6D9D89E7D91FE470
+B72BEFDA23F5DF76BE05AF4CE93137A219ED8A04A9D7D6FDF37E6B7FCDE0D90B
+986423E5960A5D9FBB4C956556E8DF90CBFAEC476FA36FD9A5C8175C9AF513FE
+D919C2DDD26BDC0D99398B9F4D03D5993DFC0930297866E1CD0A319B6B1FD958
+9E394A533A081C36D456A09920001A3D2199583EB9B84B4DEE08E3D12939E321
+990CD249827D9648574955F61BAAA11263A91B6C3D47A5190165B0C25ABF6D3E
+6EC187E4B05182126BB0D0323D943170B795255260F9FD25F2248D04F45DFBFB
+DEF7FF8B19BFEF637B210018AE02572B389B3F76282BEB29CC301905D388C721
+59616893E774413F48DE0B408BC66DCE3FE17CB9F84D205839D58014D6A88823
+D9320AE93AF96D97A02C4D5A2BB2B8C7925C4578003959C46E3CE1A2F0EAC4BF
+8B9B325E46435BDE60BC54D72BC8ACB5C0A34413AC87045DC7B84646A324B808
+6FD8E34217213E131C3B1510415CE45420688ED9C1D27890EC68BD7C1235FAF9
+1DAB3A369DD2FC3BE5CF9655C7B7EDA7361D7E05E5831B6B8E2EEC542A7B38EE
+03BE4BAC6079D038ACB3C7C916279764547C2D51976BABA94BA9866D79F13909
+95AA39B0F03103A07CBDF441B8C5669F729020AF284B7FF52A29C6255FCAACF1
+74109050FBA2602E72593FBCBFC26E726EE4AEF97B7632BC4F5F353B5C67FED2
+3EA752A4A57B8F7FEFF1D7341D895F0A3A0BE1D8E3391970457A967EFF84F6D8
+47750B1145B8CC5BD96EE7AA99DDC9E06939E383BDA41175233D58AD263EBF19
+AFC0E2F840512D321166547B306C592B8A01E1FA2564B9A26DAC14256414E4C8
+42616728D918C74D13C349F4186EC7B9708B86467425A6FDB3A396562F7EE4D8
+40B43621744CF8A23A6E532649B66C2A0002DD04F8F39618E4F572819DD34837
+B5A08E643FDCA1505AF6A1FA3DDFD1FA758013CAED8ACDDBBB334D664DFF5B53
+9560176676ABB71BBD0EE56B4CC492C0652750227CEC6CBEEE374709231B00CD
+0DE83AFDE295B314F6C8B1FFD32251C1925D96A64D739FF1DA4926460B28B3DE
+E949AA0BA3DDB16534FBA30C32092D5F712B5E8C8D5142F35AF2906E6C219D2C
+7FD9A368C193E0EB9C7E25FF03C546B6ED993F964CEDB1B8537C617170787F37
+88D6F2AD02384B01067FE3F98257BAB958BB3BCD1001090A4502DA0638080EC6
+DB784CC8AC37CDC01B29BC481D6A05ADC6188785262358C1BF1D694BBF31C1F1
+AF117C1ACED44AAC6EB4B9A2511A6762DDE8FCCBA5
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+%%EndFont 
+%%BeginFont: CMR10
+%!PS-AdobeFont-1.1: CMR10 1.00B
+%%CreationDate: 1992 Feb 19 19:54:52
+% Copyright (C) 1997 American Mathematical Society. All Rights Reserved.
+11 dict begin
+/FontInfo 7 dict dup begin
+/version (1.00B) readonly def
+/Notice (Copyright (C) 1997 American Mathematical Society. All Rights Reserved) readonly def
+/FullName (CMR10) readonly def
+/FamilyName (Computer Modern) readonly def
+/Weight (Medium) readonly def
+/ItalicAngle 0 def
+/isFixedPitch false def
+end readonly def
+/FontName /CMR10 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 48 /zero put
+dup 49 /one put
+dup 50 /two put
+dup 52 /four put
+dup 54 /six put
+dup 56 /eight put
+dup 67 /C put
+dup 78 /N put
+dup 80 /P put
+dup 83 /S put
+dup 97 /a put
+dup 98 /b put
+dup 99 /c put
+dup 100 /d put
+dup 101 /e put
+dup 102 /f put
+dup 103 /g put
+dup 104 /h put
+dup 108 /l put
+dup 109 /m put
+dup 110 /n put
+dup 111 /o put
+dup 112 /p put
+dup 114 /r put
+dup 115 /s put
+dup 116 /t put
+dup 117 /u put
+readonly def
+/FontBBox{-251 -250 1009 969}readonly def
+currentdict end
+currentfile eexec
+D9D66F633B846A97B686A97E45A3D0AA052A014267B7904EB3C0D3BD0B83D891
+016CA6CA4B712ADEB258FAAB9A130EE605E61F77FC1B738ABC7C51CD46EF8171
+9098D5FEE67660E69A7AB91B58F29A4D79E57022F783EB0FBBB6D4F4EC35014F
+D2DECBA99459A4C59DF0C6EBA150284454E707DC2100C15B76B4C19B84363758
+469A6C558785B226332152109871A9883487DD7710949204DDCF837E6A8708B8
+2BDBF16FBC7512FAA308A093FE5CF7158F1163BC1F3352E22A1452E73FECA8A4
+87100FB1FFC4C8AF409B2067537220E605DA0852CA49839E1386AF9D7A1A455F
+D1F017CE45884D76EF2CB9BC5821FD25365DDEA6E45F332B5F68A44AD8A530F0
+92A36FAC8D27F9087AFEEA2096F839A2BC4B937F24E080EF7C0F9374A18D565C
+295A05210DB96A23175AC59A9BD0147A310EF49C551A417E0A22703F94FF7B75
+409A5D417DA6730A69E310FA6A4229FC7E4F620B0FC4C63C50E99E179EB51E4C
+4BC45217722F1E8E40F1E1428E792EAFE05C5A50D38C52114DFCD24D54027CBF
+2512DD116F0463DE4052A7AD53B641A27E81E481947884CE35661B49153FA19E
+0A2A860C7B61558671303DE6AE06A80E4E450E17067676E6BBB42A9A24ACBC3E
+B0CA7B7A3BFEA84FED39CCFB6D545BB2BCC49E5E16976407AB9D94556CD4F008
+24EF579B6800B6DC3AAF840B3FC6822872368E3B4274DD06CA36AF8F6346C11B
+43C772CC242F3B212C4BD7018D71A1A74C9A94ED0093A5FB6557F4E0751047AF
+D72098ECA301B8AE68110F983796E581F106144951DF5B750432A230FDA3B575
+5A38B5E7972AABC12306A01A99FCF8189D71B8DBF49550BAEA9CF1B97CBFC7CC
+96498ECC938B1A1710B670657DE923A659DB8757147B140A48067328E7E3F9C3
+7D1888B284904301450CE0BC15EEEA00E48CCD6388F3FC3BEFD8D9C400015B65
+0F2F536D035626B1FF0A69D732C7A1836D635C30C06BED4327737029E5BA5830
+B9E88A4024C3326AD2F34F47B54739B48825AD6699F7D117EA4C4AEC4440BF6D
+AA0099DEFD326235965C63647921828BF269ECC87A2B1C8CAD6C78B6E561B007
+97BE2BC7CA32B4534075F6491BE959D1F635463E71679E527F4F456F774B2AF8
+FEF3D8C63B283796A9AD847424B4E6508546C36223A3B17EB82A56592F27FC27
+F1D49D5FF4BBC0E16231807AF7E195AA7D0D01C7566243448B222D57B811EAE6
+DE9370F84E207DC9BEC731AD6040FD9B804FA14CA264B73136F9AF34390319F6
+A543D5D4D7FDDDF2F76651E557683614521110DEC1CCAC426117DDA7D6CF1B8B
+7879B21FDC78BAB3C944BCDCD6A65B67F3692F0A8D5E36FB783A63D4FBC9842E
+2CBC2720A7206F42A99AEC79FBBA92A27965AF40A71E05E4BA8D7FC58C828491
+84A8EBDB90B1167333987F7D42A76E9C5C5A8429E1CACD4206D312E9CA60D7E0
+6E906270BD9F42EEE618B7F5CC9ACBE1FCDB7E7C02D756FBDCA1E23E47BCF2C9
+6A9C58E53950DB59E43228DF2E1018A19E70A1BE6FB3BF4E5528034516EA70F3
+4455AC77EB8515A2DE9E8EBE581EE2BF9E46CBE6493F7318E96700F47B666130
+8F6F3BA0B835825984660F4FBD13DB496215FDC5FB8A786B1A04BEC82050093B
+5BC70574DCD9B6A0297ADE74569C1543C46475A9CC8CC6267A6C8B55512546AC
+E6437740E10D7F579C8A4DD8D901A5B598D721639E2A82FC866AB87A664AB5EE
+FC7B820575D35624FAA504892ABBFE65BBFBF36CA5654039F3BFDA83A6CD672E
+3FE980F05F81FE258589761269DE4E4E4F911E68000E98D0A94C2C112EA19123
+9D8F2E2966E60FA32D53053F5757BBAEF8B91C79B7F06CE566B5620FD66270D7
+E927EBA786D4A1EC52216298DD1192B89FCCA9299A7E7E4C94170F6573FFF023
+24498CEF9F5C09B646D3235BC0F9D941B14AAB78791B669058B5DCEA57584CA5
+64A691A59E62984BCDC44A624F36F0573D00544F9E2E97DAD035D32777300D19
+9A2877182194376800FF21967D7C0584538F13306F2EE78E51767F35D1CE250A
+E70C8A915FE77FADD3CC811686A7828AA7B3426A2FAB4E920F95F5BB008A6F31
+B382FC02AB19585E0362A1B4C5E0A1295DFA75CC2C2899BCE11AEB19C108820B
+82252D028837EDD804BD0B761B8ED1E7184889A86FD63821DBC69029478FF8A3
+4CE25EC84785A921D94E9BBC1F77537C36ACA9E239449DF4A65BF7CB6C59E062
+13C969B5082BE9AE159C61DFE290784B75167136D839EBE3EEE1A4F981B1FE94
+02A2821E48804090DEC85A0167E8831210EB34D116094553E4E1CDBFA713BFC9
+54E906513EE30D0CC3D3B7A1ECFC649A614211EBEBA3D0A82B20065375277692
+9DEFCF730733EDC8571ABB876E0CC593EBF0C8A1232639035EFD2A6DDEA95809
+1D81E07187A3D4D5C02AD7D7B27E709D0C59B5E8D2297469CFC776B87A5C1927
+75C12849E31A1377C2C3E267CD8D9B658B126FB10E1C3568AD89A82FF633ECAC
+EAF113B3617FF1887B26384E13293E7B5B17F1CEDF8FBB60C2EFF8CC0B147C25
+6503D55D9FA5792A7E9470647D7BE685D73A759CAE6A5D81BD4E61025D006C46
+1BFA6538B7883E1F290530E9053A006CD6C3359EADAB2A1F3C4E79D82555AD85
+358A51B8F4F3748562D24179E30A5E9AC9441C89A707CBE0A961C3FA1A7527E8
+681795692ABEA01932EB75B2F88604189774323F783A69050B289BD67D08756A
+E949BE314C0DD523B5DE84D35B34EB138063BF200A868DF39EF05F4345CAAF54
+43BF64B22EA7DF45D287F291E26B720E664674E004B368EBAF3DB3E46E3A3AA5
+2ED71FB4611EB4615F57A9467A815CD0276D907303F74D5DAD17756EA5CA71D2
+51D7CFF758D5D80117524D1BDDFD5E1A4A1C0F1BAEE596FDD4BBE2DCF9856B60
+F2B8A66E7A691A3368E872787F98B3D6349BA4A5BB6F070BE7AE1DB6B277365F
+FD350C314AC8DDCD71D7557382A8A979EC745607FC4D9CECDDE5F2D445DCB8BB
+8815C489FA76146CF9A2957180A76C72447F57D4112A5A7F4E479776FDB87AFC
+85A9FB592D4AD20B9A2F90FE8D8C1A5C9C8D095067FE34B867BB589B323FC971
+CEA2E01AD3DC11B69D57A7BE56B270D018F9074DF2B29A9380E5A118D0022E2B
+095AAFEBD2C20B1F8076B692EE7237B241E5459B297DAE0FFF6F1A4E3DCDB6B1
+64EEB18C9FBFE0BE38C50254EE2F0B84A905E45161C7693B5CC2C4AEFB4E91EB
+24F6FC3ED64C5EE5FAC4C165B829CF5A492F42FF170606340D58D136B3CB9528
+1B42588800D80845D09AA9ABA72BA4FCEEF75926E86B4313465C70DA9BB27DC7
+94F1B5067370B125C64F86103A4C83CA5047CDB14C2B6FEF359BB1065CBDBD12
+B79929990AF8A0B56CD5EFCA32FDED04BF837A5ECAE02475194BB2F65F92CF0B
+F03B9C7750C8A49EC3D6766F8E854BEA57B47012E794C4A28826CE839444D743
+627BC51964E6F2A3F15AC749B13F6D3F46911D9C7DEC135C04859DC5BABD62A5
+A7CF4C665B24E53EE8883DBB4D8BA90B4F227CAC26D86C1BA755A863F2723ABF
+C6AC79EDA7CC490985AEAB51544AA81899F181625012E9573862F8A3FAE8EB13
+6228705FA63BEFD4AE26382304697C4CA1AC24142932C92E1BB48880BF8EDE43
+BE7E7A89584449897D79AD137DD63E862C941694A1A29DAB13D642197BB9D46E
+3D9927EFBCD85918348918FE8A4794565F44AEAC4CFCBC341B07111D240DB325
+0793F1A87BED397AF33BEEFF4FFF30F9D59FEE3A1E44FA5A0BBDB8A31774C75A
+0564E0D2E85DB38A0AB067FA21E05CF0816C266F469FF497762139EFC1C483EF
+3B4B57A01F9CA4FDD525D103732855BE33BFEC3612E607BCD5C2C855B435D53D
+D2F8A439F61E954ECBF80F1D9C0CABC7979F8843BA1F2EA44160A2194A5061AA
+8951A19F6B8E7B953ECE6CC17FF025018BC8B47EFCFD4D936A4F015F9545625A
+6E34453A10DEB30AD8A4C1F3804731F5517092229B9569591082A2E16DF9ACD3
+6E5B688E87F2DB22329302A26626095210D44DA42EBA0F677AEFA1AFEBDEA056
+E5139D824B10F2694346E8D7DB306D7C16ABD1A1CF0F661D863884C82CCF77E3
+AE43A69D7409D29393EFC04E2D8B3A316E397F4CBF252BA468C32E3803F876F1
+300A09866AE3CEFD564928ACC031DD306A890C6E004B714A93D4FEF546FE59EB
+8D1970C6E75A01A488C5B8A14D98B50D2EC93DEE71F83D95F20047FC2CFE4BC1
+F7BDCEE9E5CF4E0936C2A95296D2388946A7C7CE6F5B23F328D9197D28A1CC47
+0FEB293CC11B09397C0E4504FB16B250BE2E143A4E4D861D12CAA4E0AA6114B2
+A453CED1CFA9E7DD917343AEB89576A4D4816BE41946210059329B68DAE32541
+BEE79CB423E90475B0614781F4CD9A5694C983F2C0EB42084AF1C280454F4D70
+478DE90DF6C0AA8E4330DE61B2DC6FA7CD2C1616865DB1F549A60BBD48EFA3A9
+51EECFA5446134402DBF654CDE1857301A3C8CB7FA3FDAE0BAC2F99728F12FFD
+0636EA70956146C4AA375BFB56AB6FBFB0926BC7889A07B259BC4833064B4399
+BB0C0141C8AD51658B5C00ED0B992102959F842CAD83AC2E1ECA9CC803693CEF
+0D4E56C6F44054916C1CAC74D7340DC1298D91C9CF86A5CB833DA81CC3F3B17D
+04D850F8D94FCBB3BE3B77ABD4F9951FF64B28A0AE0D22F69486F2A51592CF17
+EE78CFE0DA3DF2C9AB375BE8A63889A94B8E4E957DB0B193FD0EC1AEFA374E84
+243606F0BA6D435532E3E3B4C6C5E09304EAE4935C0EE8EFA57C8F6F62672A56
+C892065F068FF3DEC72F51C648DA9C3FA76F58A83755F45B1796C1F7C5786953
+7D474682FB2FC1214D50DFCCD365C399D4B6D4A6C0D8E109880F047B6411F932
+A37CC8A4C9A7A2C28254D7126222084CF5A4847D937BCDD9B671102A8E7DE90F
+B87A51D65D66E285820ABDC4669DC077C12583E0F976CFE4C0CE52B2BC710A54
+2BF1D888F76B483234FDE94B3A1040D7BF85BD9A944E256D693C29C817EE6224
+78DF4E99C13409967C40F5EC374EC4DCCE7882391F29845CA4400359E70BFDD8
+0657E2AD3A0D321CC3A1656F0156A3607796D2BABE6DE746CAFD65A55CA2A719
+858D67A4F56893D3530621BDB1D5C6F5B77E0FDF8C05CF8140AF3B4BE985DA95
+5197B0E5C13D6CE8D2CA3F47232D74022B71E32A4A7D0E6F8762D71B1299BDBE
+DEC33DAF156BE6CB949E40180B4A0DD573CA16A67DC2E0688599D6CEE4D6C695
+FC34B22A5A31FF7748C2BCC79E6388DF879004F91DE836742D44379C92045C07
+616B4BA3D017BE9E1326276756868233D220111B5D07883CAC5296635CF038BC
+3066E4632630C3F3BD728B86B7312D4EFE551E00742CFD16F7C61356A07FEF16
+31E706F65A85F5F6B98149214651A8A8A8C2D6F9410E04503E8F954314C1766F
+D84B2468DC15038BE91FE7AAA7A406CF5E0E15E743B9B9E92A55F0BFC74674BB
+0763548DD4A9AE939F94B4EE98D6C65A19CE8DEF2C13F565351B0CA25BCBA062
+BB5BECB7BCBF4726C9A5B2BF817E7D47C5F3D0E7006F5069279BE3BF079E42B2
+056156B0A8AD5DDD5DD68B56BF5038C7D371DE8FF58BEDE1E75C1D5A0455C86C
+A6FB6803C2736AF5F4133B46B1613C08336736C268C7A34D10EE52444A8176E4
+65BCFF4FA10F8614CE8649C2AA9B94EB4C9585F77A5ADC5BAA39D0606D4F7E72
+681D4DD08D5BFBA868A73DCC61141A480A1EE6F43C67A1258AD10D8572955670
+E7BC45E3CC175C5542F4EC6E835E04672E9DB0843825D947923E1388B42A8188
+A69754CD2E2DBF6DF7F15BC68F5F47016FDFFAA9FE8DC29F7FAB9DAB050BB082
+DE6D38C97420B85924C40906FA0628203D67B82A0D0AE057D263AADD24D6A2BF
+95899503F50419AC3097A091171AC8DFFB78C1AA41949660ED4614579F8A8AEE
+D382F167816C830CD2A5B3282B053C668CC5C6E199E53BF37FEE02051B37F489
+5A7D9A9314EF2FECA91F2A6417621D23EFB465402511C82F3566B8A1E76793FF
+DE0DFF1ABC94DD473B66DC3D3811F75AB1D5F566592544E7E193A332328F6528
+6E747F954194D27CBF5C913DD6734BEC4BE024A24C2A176FF864CF1A6DCAF959
+624E85999EB4FD1AD20152BA74369384EF01B73380C5FDAB9317BB7434065CBF
+904D948942B8751686D7CC2194D93CA5AF3265504CF2EF1FFBC009231D1D1778
+22320A1D2558225E7C4603C566BF824B6F5046A2339D59F8DE7D751DAEDDC10D
+E7BA2E842962D89979B8F8CEB212CA07712186036CAA03F16562248F1D550C8A
+1AD433AE83ECE9F161A34471BA0B2818A0226D1F5CCD0BCFC3AB2E4E0CE60A46
+166C07332C20A564A1B18C70AE3F4BFFDCCD03EA56728EF41E151F329625069F
+1A07B52F216E4723C16EFE44751A3BAEC39EB0318E4C4722703DA5A8AFE4FED8
+CA98C7FAF9D2544CF23FB621E8AD216F2872F590DDF86E3EC87BEE7BC55EF3A5
+8BB23E2E22E8C7F2C747A48D782B9E44390DF470A5B7CAEDF508D005FE904AA9
+BBC26A9BAE16F150C65FCD1BAACF86B9D688E959BFD488AD90BD126D1061629A
+9AB9E1C78469C64D73252896DCE968293B9D3F1980B7D7F3836012B488A8D306
+F72933AB213862F2ECA86131F7B3B3FF554BFCAFE41977C1E82A84747BD42979
+2DAB623D180A61E79852EAFD5D443B3C2157040CAE70E06A457D4C6EE54E358E
+3C0B66D0274E8B894C544F98C024D114B3DF9355935FAB82B5B3B56553AE3687
+A6D92A9E8E69CA0161A157FF58B54763CC704262248C20B68F5BB8D728E0F6D0
+5FE0516C7DB04695090C5EB4291F1E2988833140A0B3008F455D01A1E661E0F4
+D2E7A5DA07F164E234AC525524F40B0D4C3FC56A8507DE9DB02F86840002C841
+D7EDC3A471D53C1647C1ACA22BDDCAF59D6D6D6F1E8F77B5760C512F606D93CA
+47FFA6A5E98F39F45CF5A587BF789E949DB9E50E990FBF037EF0AD0BD1CE3448
+0106A424A0F7D8C4A324A13260911749BAB263FBC83876A4683EA1AE7980E9C0
+AE08CCDD8EC6441D53E2EC679120D547E3E325FC2E9438180F8BF15A72A07B1E
+0DF6A900922434808C8E9DDAB3D564C6E64FDB4C247883FB1EE340445478F21B
+21E703330ED800C07AD66C197402CBF8AFFE6A267831DF01CE71809F92F4FAE0
+2636600227BA55566EFFDF09F141484B0417FEFAF7653ECAED50A521EA72F8AD
+70012AB0842C989C3017C2DE6353B10C90AB21F5A9F7D1355D0D743BE9E35180
+6023F410501E781E5514E7CDE6C913D3A8E0F04A15CFCAE176FBCE68C48969AB
+A49D4B332C1C67E8AB0968BB82A79E4D0DF069D5D0773241693E43D7E57B97DC
+68238CC5A864EB3B57276CC1D13849C4FA52D89665BA185B033E5013225F505A
+A31F9DF70320390BA2E78D6CF1BD5C8B981C1A03765BB53FDA969BF22899EF47
+6B637C99E23C5F466D449BB8A749B2066C94098E5FB0DF5544A28EFCE0136E3B
+EA20C5BD9CB2E2DA7BB8C360C3AB4D78B8F011033332702194EEE7EB5A09E06B
+232D3C625CB9C901C908F4EA6F451AA49FFA9EA8C152F7CF5D80556B39D4CC8D
+95321F3DDB498E4B6A555B5FC59E0A777E654B50EB9FA624EBC1EAFBE335CA44
+09A22B015BF372CB291EBD156383E463EC3764F101A272E76E99781070DA4CAC
+126EF33DC11716443F1F70DAE99867F42CF9061487321D51A2E343E16D02CF27
+A11B0BA64B88ED7A2C94DBD82495D2DF7D60F2EBA640E6B92325ECAEB23798BA
+6D5581A706F19300BC139D627D4A20D8C9A1D8F024ED98AFFFD0C3F02C54A6B0
+9A077776C747BC20E1E882EB77CAAC3D21E1C3C6B90180BCDC801A0583A6B8F5
+71439C14DA9D86AE1E79E98EF913AFA004ECC48263A8790F864E6F7F366AC720
+C585F8089D4A89BEF2416AB21EAD73790CA921854CC6A75D1F001A7298F2ED5B
+ED101187BBD0F4CF9AC85C5F6C060D5AF9A705D7957522D5D6F39FB46E19CFEC
+214F70EFC196A3FA64091AB580E1E3B5B7812C649D7CE8A3A6DA7D9ED6EFF752
+3B699A3AA9F1B334FB3A97B60BC8D11258BCB949EF9686647B6A0A5522563E1D
+F1A8ABAB084946899631C99F93412209C20BAB52A3A6ABC67B2DA12B83FBC68C
+7020DC99B9682D66F5C5DA4DCC6134FDFB1A50F833874538A46DA43F483B4002
+C9B540400B290B9C102D5DC4FB305E1F7DD5FF6499F1409292BEDB03D6014CE7
+BC1F6B5F4162BC56FADEEE3F084D24A497CF990BE09423BF1312B822F5C58FFB
+B8A77CF5775CFE94024A95E4BDB05DCCFAE53350E7C2BF5983CEF6751364DB9D
+B8DF0F217982DB7A2BBAC1EE9506C7281AF744F7F036BDAE6606448B7CA35206
+320B7A87A8695B19CA9714AC4503F787F7FEA66210DCF757B730960B9248294C
+97DEB2064BC8979D398E681E64A796019E8ED264278A8BAFE451403ED3E77026
+886E9D14A277462C73B9F2FA3809A8D95453A766B19260F795CDA99A79661AC9
+51528CD5F4822452EA95ECDAF9B770DFAD03CA94ED8D6D9B622E186BF054E010
+EDC1918B127A6A8C80A26EFA808C29081A018FC1501F9F7BCBE39DC600D37751
+DEAB8C2742E29F57F8B1A279727BA66A2155119A0FABDF704D742566D6317C14
+2AA13BE9DAB4A39A4B18442D2CD1626E677669B25D29B3FFC8887490670347E9
+3D830C5AD46780898F176ADA270A7DF6BA9D8869B7E98DA9800D484691D1C466
+4B942E08EAD9988178EF67F7733ED051E49159C329DC444B9278F8CAAB1BD0CE
+57BD4461D5483D6A3BA0D94FBE6A20F7370B132819E453B7E03E8D6D509A87FE
+BD9534DE6118C4A6717DC5CF77411E0A8F804FA38FB955C66A42DE5525A3111B
+E2124CBC71B927051F7FB892BC42936A1C53B8DB13075402BD4080216A226636
+DF2CAB859F67430D8CCE60A1EF18205ED93EF4EB608B037B88D3CC7FFDC5252F
+691BF753FC
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+%%EndFont 
+TeXDict begin 40258437 52099154 1000 8000 8000 (master.dvi)
+@start /Fa 197[307 58[{}1 1106.96 /CMMI10 rf /Fb 138[615
+430 437 434 1[615 553 615 922 307 3[615 553 338 492 615
+492 615 553 13[615 2[753 1[830 10[799 10[553 1[553 1[553
+1[553 553 553 48[{}27 1106.96 /CMR10 rf end
+%%EndProlog
+%%BeginSetup
+%%Feature: *Resolution 8000dpi
+TeXDict begin
+ end
+%%EndSetup
+TeXDict begin 1 0 bop 8524 19095 a
+ /PSfrag where{pop(Cellsshelt)[[0(cl)1 0]](Numberofne)[[1(bc)1 0]](x0)[[2(tc)1 0]](x11)[[3(tc)1 0]](x2)[[4(tc)1 0]](x4)[[5(tc)1 0]](x6)[[6(tc)1 0]](x8)[[7(tc)1 0]](y0)[[8(cr)1 0]](y11)[[9(cr)1 0]](y2)[[10(cr)1 0]](y4)[[11(cr)1 0]](y6)[[12(cr)1 0]](y8)[[13(cr)1 0]]14 0 -1/Begin PSfrag}{userdict /PSfrag{pop}put}ifelse
+ 8524 19095 a @beginspecial
+0 @llx 0 @lly 300 @urx 168 @ury 2126 @rwi @setspecial
+%%BeginDocument: input.eps
+%!PS-Adobe-3.0 EPSF-1.2
+%%BoundingBox: 0 0 300 168
+%%HiResBoundingBox: 0 0 300 168
+%%Creator: (Wolfram Mathematica 7.0 for Mac OS X x86 (32-bit) (November 10, 2008))
+%%CreationDate: (Tuesday, July 6, 2010) (18:14:36)
+%%Title: Clipboard
+%%DocumentNeededResources: font Times-Roman
+%%DocumentSuppliedResources: font Times-Roman-MISO
+%%DocumentNeededFonts: Times-Roman
+%%DocumentSuppliedFonts: Times-Roman-MISO
+%%DocumentFonts: Times-Roman
+%%+ Times-Roman-MISO
+%%EndComments
+/g { setgray} bind def
+/k { setcmykcolor} bind def
+/p { gsave} bind def
+/r { setrgbcolor} bind def
+/w { setlinewidth} bind def
+/C { curveto} bind def
+/F { fill} bind def
+/L { lineto} bind def
+/rL { rlineto} bind def
+/P { grestore} bind def
+/s { stroke} bind def
+/S { show} bind def
+/N {currentpoint 3 -1 roll show moveto} bind def
+/Msf { findfont exch scalefont [1 0 0 -1 0 0 ] makefont setfont} bind def
+/m { moveto} bind def
+/Mr { rmoveto} bind def
+/Mx {currentpoint exch pop moveto} bind def
+/My {currentpoint pop exch moveto} bind def
+/X {0 rmoveto} bind def
+/Y {0 exch rmoveto} bind def
+/MacintoshRomanEncoding [
+	/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+	/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+	/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+	/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+	/space/exclam/quotedbl/numbersign/dollar/percent/ampersand/quotesingle
+	/parenleft/parenright/asterisk/plus/comma/hyphen/period/slash
+	/zero/one/two/three/four/five/six/seven
+	/eight/nine/colon/semicolon/less/equal/greater/question
+	/at/A/B/C/D/E/F/G
+	/H/I/J/K/L/M/N/O
+	/P/Q/R/S/T/U/V/W
+	/X/Y/Z/bracketleft/backslash/bracketright/asciicircum/underscore
+	/grave/a/b/c/d/e/f/g
+	/h/i/j/k/l/m/n/o
+	/p/q/r/s/t/u/v/w
+	/x/y/z/braceleft/bar/braceright/asciitilde/.notdef
+	/Adieresis/Aring/Ccedilla/Eacute/Ntilde/Odieresis/Udieresis/aacute
+	/agrave/acircumflex/adieresis/atilde/aring/ccedilla/eacute/egrave
+	/ecircumflex/edieresis/iacute/igrave/icircumflex/idieresis/ntilde/oacute
+	/ograve/ocircumflex/odieresis/otilde/uacute/ugrave/ucircumflex/udieresis
+	/dagger/degree/cent/sterling/section/bullet/paragraph/germandbls
+	/registered/copyright/trademark/acute/dieresis/.notdef/AE/Oslash
+	/.notdef/plusminus/.notdef/.notdef/yen/.notdef/.notdef/.notdef
+	/.notdef/.notdef/.notdef/ordfeminine/ring/.notdef/ae/oslash
+	/questiondown/exclamdown/logicalnot/.notdef/florin/.notdef/.notdef/guillemotleft
+	/guillemotright/ellipsis/.notdef/Agrave/Atilde/Otilde/OE/oe
+	/endash/emdash/quotedblleft/quotedblright/quoteleft/quoteright/divide/.notdef
+	/ydieresis/Ydieresis/.notdef/currency/guilsinglleft/guilsinglright/.notdef/.notdef
+	/daggerdbl/dotaccent/quotesinglbase/quotedblbase/perthousand/Acircumflex/Ecircumflex/Aacute
+	/Edieresis/Egrave/Iacute/Icircumflex/Idieresis/Igrave/Oacute/Ocircumflex
+	/.notdef/Ograve/Uacute/Ucircumflex/Ugrave/dotlessi/circumflex/tilde
+	/macron/.notdef/.notdef/.notdef/ogonek/.notdef/.notdef/.notdef
+] def
+1 -1 scale 0 -167.533 translate
+-47 -12 translate
+[1 0 0 1 0 0 ]  concat
+1 w
+0 g
+[ ] 0 setdash
+2 setlinecap
+0 setlinejoin
+10 setmiterlimit
+p
+newpath 45 10 m
+45 181.533 L
+349 181.533 L
+349 10 L
+closepath
+clip newpath
+p
+newpath 47 11.533 m
+47 179.533 L
+347 179.533 L
+347 11.533 L
+closepath
+clip newpath
+3.239 setmiterlimit
+0.798 0.825 0.968 r
+newpath 70 173.689 m
+70 169.231 L
+90.75 169.231 L
+90.75 173.689 L
+closepath
+F
+0 g
+0.5 w
+[ ] 0 setdash
+3.25 setmiterlimit
+70 173.689 m
+70 169.231 L
+90.75 169.231 L
+90.75 173.689 L
+closepath
+s
+p
+newpath 47 160.063 m
+47 173.939 L
+68.25 173.939 L
+68.25 160.063 L
+closepath
+clip newpath
+P
+0.798 0.825 0.968 r
+newpath 90.75 173.689 m
+90.75 160.313 L
+111.499 160.313 L
+111.499 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+90.75 173.689 m
+90.75 160.313 L
+111.499 160.313 L
+111.499 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 111.499 173.689 m
+111.499 151.395 L
+132.249 151.395 L
+132.249 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+111.499 173.689 m
+111.499 151.395 L
+132.249 151.395 L
+132.249 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 132.249 173.689 m
+132.249 120.183 L
+152.998 120.183 L
+152.998 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+132.249 173.689 m
+132.249 120.183 L
+152.998 120.183 L
+152.998 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 152.998 173.689 m
+152.998 115.724 L
+173.748 115.724 L
+173.748 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+152.998 173.689 m
+152.998 115.724 L
+173.748 115.724 L
+173.748 173.689 L
+closepath
+s
+p
+newpath 47 44.132 m
+47 173.939 L
+68.25 173.939 L
+68.25 44.132 L
+closepath
+clip newpath
+P
+0.798 0.825 0.968 r
+newpath 173.748 173.689 m
+173.748 44.382 L
+194.497 44.382 L
+194.497 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+173.748 173.689 m
+173.748 44.382 L
+194.497 44.382 L
+194.497 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 194.497 173.689 m
+194.497 93.429 L
+215.247 93.429 L
+215.247 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+194.497 173.689 m
+194.497 93.429 L
+215.247 93.429 L
+215.247 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 215.247 173.689 m
+215.247 111.265 L
+235.996 111.265 L
+235.996 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+215.247 173.689 m
+215.247 111.265 L
+235.996 111.265 L
+235.996 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 235.996 173.689 m
+235.996 155.854 L
+256.746 155.854 L
+256.746 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+235.996 173.689 m
+235.996 155.854 L
+256.746 155.854 L
+256.746 173.689 L
+closepath
+s
+0.798 0.825 0.968 r
+newpath 277.495 173.689 m
+277.495 169.231 L
+298.245 169.231 L
+298.245 173.689 L
+closepath
+F
+0 g
+[ ] 0 setdash
+277.495 173.689 m
+277.495 169.231 L
+298.245 169.231 L
+298.245 173.689 L
+closepath
+s
+0.2 w
+[ ] 0 setdash
+p
+0 setlinecap
+65.245 173.689 m
+303 173.689 L
+s
+P
+p
+newpath 310 166.846 m
+310 180.533 L
+348 180.533 L
+348 166.846 L
+closepath
+clip newpath
+p
+1 w
+0 g
+[ ] 0 setdash
+2 setlinecap
+0 setlinejoin
+10 setmiterlimit
+[1 0 0 1 311 167.846 ]  concat
+1 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+38 13.688 L
+38 -2 L
+closepath
+clip newpath
+/MISOfy
+{
+    /newfontname exch def
+    /oldfontname exch def
+
+    oldfontname findfont
+    dup length dict begin
+        {1 index /FID ne {def} {pop pop} ifelse} forall
+        /Encoding MacintoshRomanEncoding def
+        currentdict
+    end
+
+    newfontname exch definefont pop
+} def
+%%IncludeResource: font Times-Roman
+%%IncludeFont: Times-Roman
+%%BeginResource: font Times-Roman-MISO
+%%BeginFont: Times-Roman-MISO
+/Times-Roman /Times-Roman-MISO MISOfy
+%%EndFont
+%%EndResource
+%%IncludeResource: font Times-Roman-MISO
+%%IncludeFont: Times-Roman-MISO
+9 /Times-Roman-MISO Msf
+0 8.688 m
+(Cellsshelt) N
+P
+[1 0 0 1 -311 -167.846 ]  concat
+1 w
+[ ] 0 setdash
+P
+P
+0 g
+0.25 w
+[ ] 0 setdash
+p
+0 setlinecap
+70 173.689 m
+71.486 173.689 L
+s
+P
+[1 0 0 1 58 167.846 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+11 13.688 L
+11 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -58 -167.846 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 172.798 m
+71.486 172.798 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 58 166.954 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+11 13.688 L
+11 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -58 -166.954 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 171.906 m
+71.486 171.906 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 58 166.062 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+11 13.688 L
+11 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -58 -166.062 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 171.014 m
+71.486 171.014 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 58 165.17 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+11 13.688 L
+11 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -58 -165.17 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 170.122 m
+71.486 170.122 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 58 164.279 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+11 13.688 L
+11 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -58 -164.279 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 169.231 m
+71.486 169.231 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 53 163.387 ]  concat
+0.25 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+16 13.688 L
+16 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -53 -163.387 ]  concat
+0.25 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.25 w
+[ ] 0 setdash
+0.125 w
+[ ] 0 setdash
+p
+0 setlinecap
+70 173.466 m
+70.892 173.466 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 168.466 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -168.466 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 173.244 m
+70.892 173.244 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 168.244 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -168.244 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 173.021 m
+70.892 173.021 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 168.021 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -168.021 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 172.575 m
+70.892 172.575 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 167.575 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -167.575 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 172.352 m
+70.892 172.352 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 167.352 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -167.352 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 172.129 m
+70.892 172.129 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 167.129 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -167.129 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 171.683 m
+70.892 171.683 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 166.683 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -166.683 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 171.46 m
+70.892 171.46 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 166.46 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -166.46 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 171.237 m
+70.892 171.237 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 166.237 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -166.237 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 170.791 m
+70.892 170.791 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 165.791 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -165.791 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 170.568 m
+70.892 170.568 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 165.568 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -165.568 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 170.345 m
+70.892 170.345 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 165.345 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -165.345 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 169.899 m
+70.892 169.899 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 164.899 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -164.899 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 169.676 m
+70.892 169.676 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 164.676 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -164.676 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[ ] 0 setdash
+p
+0 setlinecap
+70 169.453 m
+70.892 169.453 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 67 164.453 ]  concat
+0.125 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 12 L
+2 12 L
+2 -2 L
+closepath
+clip newpath
+P
+[1 0 0 1 -67 -164.453 ]  concat
+0.125 w
+[ ] 0 setdash
+[1 0 0 1 0 0 ]  concat
+0.125 w
+[ ] 0 setdash
+0 g
+0.2 w
+[ ] 0 setdash
+p
+0 setlinecap
+70 176.628 m
+70 29.687 L
+s
+P
+[1 0 0 1 0 0 ]  concat
+0.2 w
+[ ] 0 setdash
+p
+newpath 46 11 m
+46 24.687 L
+94 24.687 L
+94 11 L
+closepath
+clip newpath
+p
+1 w
+0 g
+[ ] 0 setdash
+2 setlinecap
+0 setlinejoin
+10 setmiterlimit
+[1 0 0 1 47 12 ]  concat
+1 w
+[ ] 0 setdash
+p
+newpath -2 -2 m
+-2 13.688 L
+48 13.688 L
+48 -2 L
+closepath
+clip newpath
+%%IncludeResource: font Times-Roman-MISO
+%%IncludeFont: Times-Roman-MISO
+9 /Times-Roman-MISO Msf
+0 8.688 m
+(Numberofne) N
+P
+[1 0 0 1 -47 -12 ]  concat
+1 w
+[ ] 0 setdash
+P
+P
+[1 0 0 1 0 0 ]  concat
+0.2 w
+[ ] 0 setdash
+P
+P
+1 w
+0 g
+[ ] 0 setdash
+2 setlinecap
+0 setlinejoin
+10 setmiterlimit
+%Trailer
+%EOF
+
+%%EndDocument
+ @endspecial 8524 19095 a
+ /End PSfrag
+ 8524 19095 a 8524 -707 a
+ /Hide PSfrag
+ 8524
+-707 a -1344 61 a Fb(PSfrag)370 b(replacemen)-31 b(ts)p
+-1344 454 9868 45 v 8524 498 a
+ /Unhide PSfrag
+ 8524 498 a 1497 1442 a
+  {
+
+1497 1442 a 384 x Fb(Cells)371 b(sheltered)1497 1442
+y
+  } 0/Place PSfrag
+ 1497 1442 a 4549 3155 a
+  {
+ 4549 3155 a -3974 w Fb(Num)-31
+b(b)31 b(er)369 b(of)h(nests)4549 3155 y
+  } 1/Place PSfrag
+ 4549 3155 a
+8247 3770 a
+  {
+ 8247 3770 a 7970 4483 a Fb(0)8247 3770 y
+  } 2/Place PSfrag
+
+8247 3770 a 8247 5098 a
+  {
+ 8247 5098 a 7970 5811 a Fb(1)8247
+5098 y
+  } 3/Place PSfrag
+ 8247 5098 a 7817 6426 a
+  {
+ 7817 6426 a 7110 7140
+a Fb(0)p Fa(:)p Fb(2)7817 6426 y
+  } 4/Place PSfrag
+ 7817 6426 a 7817 7755
+a
+  {
+ 7817 7755 a 7110 8468 a Fb(0)p Fa(:)p Fb(4)7817 7755
+y
+  } 5/Place PSfrag
+ 7817 7755 a 7817 9083 a
+  {
+ 7817 9083 a 7110 9797 a Fb(0)p
+Fa(:)p Fb(6)7817 9083 y
+  } 6/Place PSfrag
+ 7817 9083 a 7817 10412 a
+  {
+ 7817
+10412 a 7110 11125 a Fb(0)p Fa(:)p Fb(8)7817 10412 y
+  } 7/Place PSfrag
+
+7817 10412 a 8524 12097 a
+  {
+ 8524 12097 a 7971 12453 a Fb(0)8524
+12097 y
+  } 8/Place PSfrag
+ 8524 12097 a 8524 13425 a
+  {
+ 8524 13425 a 7971 13782
+a Fb(1)8524 13425 y
+  } 9/Place PSfrag
+ 8524 13425 a 8524 14753 a
+  {
+ 8524 14753
+a 7109 15110 a Fb(0)p Fa(:)p Fb(2)8524 14753 y
+  } 10/Place PSfrag
+ 8524 14753
+a 8524 16082 a
+  {
+ 8524 16082 a 7109 16438 a Fb(0)p Fa(:)p
+Fb(4)8524 16082 y
+  } 11/Place PSfrag
+ 8524 16082 a 8524 17410 a
+  {
+ 8524 17410
+a 7109 17767 a Fb(0)p Fa(:)p Fb(6)8524 17410 y
+  } 12/Place PSfrag
+ 8524 17410
+a 8524 18738 a
+  {
+ 8524 18738 a 7109 19095 a Fb(0)p Fa(:)p
+Fb(8)8524 18738 y
+  } 13/Place PSfrag
+ 8524 18738 a eop end
+%%Trailer
+
+userdict /end-hook known{end-hook}if
+%%EOF
