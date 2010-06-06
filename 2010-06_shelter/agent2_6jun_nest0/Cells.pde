@@ -1,0 +1,84 @@
+class Cells {
+
+  int x,y; // 
+  boolean shelter = false ;
+  //int diam = 2 ; 
+  int i, j;
+  int xleft, xright, ytop, ybottom;
+  int jup,jdown,ileft,iright ;
+  int nRange, eRange, sRange, wRange = 0 ; 
+  boolean nShelter, eShelter, sShelter, wShelter = false ;
+  int cfill;
+  int bI, bJ ; 
+  //int nshelter;
+
+  // Walls constructor
+  Cells(int ipos, int jpos, int breedI, int breedJ) {  
+    x = ipos*gridSize+gridSize/2;
+    i=ipos;
+    j=jpos;
+    bI = breedI;
+    bJ = breedJ; 
+    y = jpos*gridSize+gridSize/2;
+    xleft=x-gridSize/2;
+    xright=x+gridSize/2;
+    ytop=y-gridSize/2;
+    ybottom=y+gridSize/2;
+  }
+
+  void assess() { 
+
+    // if there is a wall in the sheltered direction, the cell will be coloured grey  
+    wRange = 2; // range of shelter from West
+    nRange = 2; // range of shelter from North
+    eRange = 2; // range of shelter from East
+    sRange = 2; // range of shelter from South
+
+    cfill= 100;  
+
+    jup=j-0;
+    jdown=rows-j-(sRange-1);
+    ileft=i-0;
+    iright=cols-i-(eRange-1);
+
+    for(int it=0; it < min(jup,nRange ) ; it++) {
+      if(breed[bI][bJ].hgrid[i][j-it].built==true) {
+        nShelter=true ; // partial shelter from North
+      }
+    }
+
+    for(int it=0; it<min(iright,eRange); it++) {
+      if(breed[bI][bJ].vgrid[i+it+1][j].built==true) {
+        eShelter=true ; // partial shelter from East
+      }
+    }
+
+    for(int it=0; it<min(jdown,sRange); it++) {
+      if(breed[bI][bJ].hgrid[i][j+it+1].built==true) {
+        sShelter=true ; // partial shelter from South
+      }
+    }
+
+    for(int it=0; it<min(ileft,wRange); it++) {
+      if(breed[bI][bJ].vgrid[i-it][j].built==true) {
+        wShelter=true ; // partial shelter from West
+        cfill=100/(wRange-it) ;
+      }
+    }
+    
+    // partial or full shelter necessary? 
+    if((wShelter==true) && (nShelter==true) && (sShelter==true) && (eShelter==true)) { 
+      shelter=true ; 
+    }
+  }
+
+  void display() {
+
+    if (shelter==true) { 
+      fill(cfill,60);
+      noStroke();
+      rect(xleft,ytop,gridSize,gridSize) ;    
+    }
+  }
+}
+
