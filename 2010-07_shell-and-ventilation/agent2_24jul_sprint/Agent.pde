@@ -1,0 +1,195 @@
+class Agent {
+  int x,y, step, mS,r ;
+  float rb; 
+  int mStep; 
+  int nstep=0;
+  int imin,imax,jmin,jmax;
+  int i,j;
+  int moveDir, buildDir;
+  int stepLength;
+  int[] moveArray = new int[0];  
+  int[] buildArray = new int[0];
+  String[] histBuildArray = new String[0];  
+  int xleft, xright, ytop, ybottom; 
+  int bI, genN; 
+  float nWeight, eWeight, sWeight, wWeight, nMax, eMax, sMax, wMax;
+  boolean testshelt= false;
+  boolean phersens=false;
+
+  // Make constructor
+  Agent(int ipos, int jpos, int stepSize, int stepMaximum, int breedI, int generN) {
+    x = ipos*gridSize+gridSize/2;
+    y = jpos*gridSize+gridSize/2;
+    step = stepSize; 
+    mStep = int(random(stepMaximum/2,stepMaximum));
+    bI = breedI;
+    genN = generN; 
+  }
+
+  void sense() {
+
+    // What direction is available to move/build?
+    // detect surroundings (should be global though) 
+    i=(x-gridSize/2)/gridSize;
+    j=(y-gridSize/2)/gridSize;
+    xleft=x-gridSize/2;
+    xright=x+gridSize/2;
+    ytop=y-gridSize/2;
+    ybottom=y+gridSize/2;
+
+
+    // What already is built?
+    buildArray = new int[0];
+
+    if (gen[genN].breed[bI].hgrid[i][j].built==false ) {  
+      nWeight = gen[genN].nWeightIn ; // North
+    }  
+
+    if (gen[genN].breed[bI].vgrid[i+1][j].built==false) { 
+      eWeight = gen[genN].eWeightIn ; // East
+    }
+
+    if (gen[genN].breed[bI].hgrid[i][j+1].built==false) { 
+      sWeight = gen[genN].sWeightIn ; // South
+    }
+
+    if (gen[genN].breed[bI].vgrid[i][j].built==false) { 
+      wWeight = gen[genN].wWeightIn ; // West
+    }
+
+    nMax=nWeight;
+    eMax=eWeight+nMax;
+    sMax=sWeight+eMax;
+    wMax=wWeight+sMax;
+
+    if (gen[genN].breed[bI].cgrid[i][j].shelter==true) {
+      testshelt=true; 
+    }
+
+    // Where can we move?
+    moveArray = new int[0];
+    if ((j>0) && (gen[genN].breed[bI].hgrid[i][j].built==false ) ) { 
+      moveArray = append(moveArray,0) ; 
+    } // North
+    if ((i>0) && (gen[genN].breed[bI].vgrid[i][j].built==false)) { 
+      moveArray = append(moveArray,3) ; 
+    } // West
+    if ((i<cols-1) && (gen[genN].breed[bI].vgrid[i+1][j].built==false) ){ 
+      moveArray = append(moveArray,1) ; 
+    } // East
+    if ((j<rows-1) && (gen[genN].breed[bI].hgrid[i][j+1].built==false)){ 
+      moveArray = append(moveArray,2) ; 
+    } // South
+
+    // PHEROMONE SENSING
+    if(phersens==false) {
+    if(gen[genN].breed[bI].cgrid[i][j].cpher==1) { nstep=mStep-5; }// if pheromone level = 1, build in two steps
+    if(gen[genN].breed[bI].cgrid[i][j].cpher==2) { nstep=mStep-4; }// if pheromone level = 2, build in one step     
+    if(gen[genN].breed[bI].cgrid[i][j].cpher>2) { nstep=mStep-3; }// if pheromone level = 1, build this step 
+    if(gen[genN].breed[bI].cgrid[i][j].cpher>0) { phersens=true ; }// if pheromone level = 1, build this step 
+    }
+    //bug(x,y,220); //display bug at beginning of timestep
+
+  }
+
+
+
+  void move() {
+    if(nstep<mStep){ 
+
+      // Move the bug a step in a random direction 
+      if(moveArray.length >0) { // if there is more than one option
+        r = int(random(0,moveArray.length)); // take random value of moveArray
+        moveDir = moveArray[r];//int(random(0,4)) select moveArray value
+        stepLength= 1;//int(random(1,3));
+
+        if (moveDir == 0) { 
+          y -= step*stepLength ;  
+        }
+        if (moveDir == 1) { 
+          x += step*stepLength ;  
+        }
+        if (moveDir == 2) { 
+          y += step*stepLength ;  
+        }
+        if (moveDir == 3) { 
+          x -= step*stepLength ;  
+        }
+      }
+      nstep++; 
+
+    }
+  }
+
+  void build(){
+    if(nstep==mStep) {
+      sense();
+      if(wMax>0) { // if there is more than one option
+        rb=random(0,wMax);
+        if(rb<=nMax) {
+          buildDir = 0 ; // build north
+          gen[genN].breed[bI].hgrid[i][j].construct() ; 
+        }
+
+        if((rb>nMax) && (rb<=eMax)) {
+          buildDir = 1 ; // build east
+          gen[genN].breed[bI].vgrid[i+1][j].construct() ; 
+        }
+
+        if((rb>eMax) && (rb<=sMax)) {
+          buildDir = 2 ; // build south
+          gen[genN].breed[bI].hgrid[i][j+1].construct() ;           
+        }
+
+        if((rb>sMax) && (rb<=wMax)) {
+          buildDir = 3 ; // build west
+          gen[genN].breed[bI].vgrid[i][j].construct() ;           
+        }
+
+        phersens=false;
+        // x=10;
+        //y=10;
+        histBuildArray = append(histBuildArray,nf(buildDir,1));
+
+        //delay(100);
+      }
+      nstep=0;
+    }
+  } 
+
+  void display() { 
+    bug(x,y,0); 
+  }
+
+
+  // construction of bug shape below
+  void bug(float x, float y, int c) {
+
+    fill(c);  
+    stroke(c);
+    ellipse(x,y,10,16);
+    strokeWeight(1);
+    noFill();
+    beginShape();
+    vertex(x-9,y-10);
+    vertex(x-7,y-2);
+    vertex(x+7,y-2);
+    vertex(x+9,y-10);
+    endShape();
+
+    beginShape();
+    vertex(x-9,y+10);
+    vertex(x-7,y+2);
+    vertex(x+7,y+2);
+    vertex(x+9,y+10);
+    endShape();
+  }
+
+}
+
+
+
+
+
+
+
