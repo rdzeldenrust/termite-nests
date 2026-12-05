@@ -47,8 +47,30 @@ Each folder keeps the sketches' original names, so they still open in Processing
 | Jun 2010 | `2010-06_urban` | One nest drawn over a site plan (the plan image isn't included). |
 | Jun–Jul 2010 | `2010-06_generations` | 100 nests at once, then 20 generations of 100 nests, nudging a building weight to get more shelter from 30 blocks. |
 | Jul 2010 | `2010-07_shell-and-ventilation` | Pheromone trails; then a heat balance on a pre-built room, scored on layers needed to reach 30 °C; then CO₂. |
-| May–Jun 2011 | `2011_grow-flow` | A restart: one, two, then three agents thickening the letter outlines GROW and FLOW. |
-| Oct 2012 – Mar 2013 | `2012-13_later-variants` | FLOW with a warmer outside and a 40 °C target; one agent between two houses with different outdoor temperatures. |
+| May–Jun 2011 | `2011_grow-flow` | A restart: one, then two, then three agents thickening pre-built wall outlines, which by June spell PAL, GROW and FLOW. |
+| Oct 2012 – Mar 2013 | `2012-13_later-variants` | FLOW with a warmer outside and a 40 °C target; one agent insulating a house between two neighbours, with colder air behind it than in front. |
+
+## Snapshots
+
+Saved at the time by the sketches, apart from the two plots, which I made in Mathematica from the run logs.
+
+<table>
+<tr>
+<td width="50%"><img src="2010-06_shelter/agent2_5jun_shelter3fullshelter/agent2_5jun_shelter_seed0max100alldir.jpg" alt="Random walls on a grid with a few grey sheltered cells"><br><sub><b>June 2010</b>, <code>agent2_5jun_shelter3fullshelter</code>. One agent after 100 blocks. Grey cells count as sheltered; here only 4 are.</sub></td>
+<td width="50%"><img src="2010-07_shell-and-ventilation/agent2_24jul_sprint/urban26d0hr24.jpg" alt="Six small nests with pink pheromone circles around the agents"><br><sub><b>July 2010</b>, <code>agent2_24jul_sprint</code>. Pink circles are pheromone marks left around new walls; agents on them build sooner.</sub></td>
+</tr>
+<tr>
+<td><img src="images/2010-06_weights-over-generations.png" alt="Stacked chart of the N, E, S and W building weights and sheltered cells over 30 generations"><br><sub><b>June 2010</b>, plotted from the logs in <code>agent2_22jun_gen1</code>. Shares of the four building weights (N, E, S, W) and sheltered cells (blue line) over 30 generations. The saved code is set to 20 generations, so this run used different settings.</sub></td>
+<td><img src="images/2010-07_layers-histogram.png" alt="Histogram of layers needed to reach the target temperature across 100 nests, mean 86"><br><sub><b>July 2010</b>, <code>agent2_26jl_shell</code>. Layers each of 100 nests needed to reach the target temperature (mean 86).</sub></td>
+</tr>
+<tr>
+<td><img src="2010-07_shell-and-ventilation/agent2_26jl_vent/urban28d2hr56.png" alt="Six small square rooms with very thick black walls, CO2 around 2.5 per cent"><br><sub><b>July 2010</b>, <code>agent2_26jl_vent</code>. Rooms with very thick walls. Indoor CO₂ is above 2 %, past the point where the building rule flips.</sub></td>
+<td><img src="2011_grow-flow/_7jun11/urban7d23hr52.png" alt="Six nests whose walls spell PAL, thickened unevenly"><br><sub><b>June 2011</b>, <code>_7jun11</code>. Two agents thickening walls that spell PAL.</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="2012-13_later-variants/portfolio_asymm_sens/portf6d18hr27.png" alt="Six runs of an L-shaped house between two neighbours, each at 24 degrees"><br><sub><b>March 2013</b>, <code>portfolio_asymm_sens</code>. One agent insulating a house between two neighbours, with colder air behind (top) than in front. Each run stops at 24 °C, after about 275–310 layers.</sub></td>
+</tr>
+</table>
 
 ## What didn't work
 
